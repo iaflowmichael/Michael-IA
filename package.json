@@ -1,0 +1,35 @@
+{
+  "name": "iaflow-landing-page",
+  "version": "1.0.0",
+  "description": "Landing page N-E-U-R-A-L-E pour IAflow - Capture de leads pour la communauté WhatsApp",
+  "main": "index.html",
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "echo 'Static site - no build required'",
+    "deploy": "netlify deploy --prod"
+  },
+  "keywords": [
+    "landing-page",
+    "iaflow",
+    "automation",
+    "ai",
+    "lead-generation",
+    "netlify"
+  ],
+  "author": "IAflow by Michael",
+  "license": "MIT",
+  "dependencies": {
+    "nodemailer": "^6.9.7"
+  },
+  "devDependencies": {
+    "netlify-cli": "^17.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/username/iaflow-landing"
+  },
+  "homepage": "https://iaflow-landing.netlify.app"
+}
